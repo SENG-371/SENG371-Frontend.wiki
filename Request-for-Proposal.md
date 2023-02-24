@@ -23,7 +23,7 @@ January 20th, 2023
 [5.0 Known interaction with other systems within or outside the client organization](Known-interaction-with-other-systems-within-or-outside-the-client-organization)<br>
 [6.0 Known constraints to development](Known-constraints-to-development)<br>
 [7.0  Project Schedule](Project-Schedule)<br>
-[8.0 Project Team]()<br>
+[8.0 Project Team](Project-Team)<br>
 [9.0 Glossary of Terms](Glossary-of-terms)<br>
 
 [Back to Home](Home)
