@@ -1,0 +1,10 @@
+# Welcome to the Modern Electronic Health System wiki!
+Here you will find links to all the deliverables to each milestone
+
+## Milestone 1
+- [Request for Proposal](Request-for-Proposal)
+- [Requirements Document](Requirements-Document)
+- [Software Self Adaptation](Software-Self-Adaptation)
+- [Architecture (Mental Model)](Architecture-(Mental-Model))
+- [User Interface Prototypes](User-Interface-Prototype)
+- [Software Development Tools](Software-Development-Tools)
