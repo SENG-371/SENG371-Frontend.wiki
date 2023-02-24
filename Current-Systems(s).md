@@ -1,0 +1,3 @@
+[Back to Home](Request-for-Proposal)
+
+Currently, no such system exists to provide an estimate of the wait time for prospective patients at a medical clinic. Thus, this tool will provide novel functionality not currently covered by the existing IT system in the medical clinic. Electronic health record (EHR) systems are used in medical environments, but their scope is limited to maintaining the records of patients, scheduling medical tests, and inter-hospital communication. This EHR system will not communicate with the new system to maintain the strict confidentiality and privacy requirements of medical records.
