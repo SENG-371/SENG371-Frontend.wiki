@@ -20,7 +20,7 @@ January 30th, 2023
 [2.0 Overall Description](2.0-Overall-Description)<br>
 [3.0 System Features](3.0-System-Features)<br>
 [4.0 External Interface Requirements](4.0-External-Interface-Requirements)<br>
-[5.0 Other Non-functional Requirements](https://github.com/ethan-mcnamara/SENG371-CourseProject/wiki/5.0-Other-Non-functional-Requirements)<br>
+[5.0 Other Non-functional Requirements](5.0-Other-Non-functional-Requirements)<br>
 [Appendix](Appendix)<br>
 
 [Back to Home](Home)
