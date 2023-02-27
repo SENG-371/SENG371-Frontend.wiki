@@ -8,3 +8,10 @@ Here you will find links to all the deliverables to each milestone
 - [Architecture (Mental Model)](Architecture-(Mental-Model))
 - [User Interface Prototypes](User-Interface-Prototype)
 - [Software Development Tools](Software-Development-Tools)
+
+## Milestone 2
+- [Request for Change Document]()
+- [Updated Requirements Document]()
+- [Updated Architecture (Mental Model)]()
+- [CI/CD Tools]()
+- [Changes to application]()
