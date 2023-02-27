@@ -16,7 +16,7 @@ January 30th, 2023
 
 <strong>Table of Contents</strong>
 
-[1.0 Introduction](IntroductionV2)<br>
+[1.0 Introduction](Introduction)<br>
 [2.0 Overall Description](2.0-Overall-Description)<br>
 [3.0 System Features](https://github.com/ethan-mcnamara/SENG371-CourseProject/wiki/3.0-System-Features)<br>
 [4.0 External Interface Requirements](4.0-External-Interface-Requirements)<br>
