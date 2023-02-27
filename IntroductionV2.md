@@ -1,4 +1,4 @@
-[Back to home](Requirements-Document)
+[Back to home](Updated-Requirements-Document)
 
 # 1.0 Introduction
 Legacy electronic health record (EHR) systems can delay medical practitioners in their administrative duties due to outdated technologies and workflows. In upgrading their EHR system, Lullaby Medical Clinic aims to improve the practitioners experience. 
