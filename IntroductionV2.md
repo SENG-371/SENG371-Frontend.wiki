@@ -1,8 +1,8 @@
 [Back to home](Requirements-Document)
 
 # 1.0 Introduction
-Legacy electronic health record (EHR) systems can delay medical practitioners in their administrative duties due to outdated technologies and workflows. In upgrading their EHR system, Lullaby Medical Clinic aims to improve their patients’ experience while also reducing the issues faced by their employees.
-1.1 Purpose
+Legacy electronic health record (EHR) systems can delay medical practitioners in their administrative duties due to outdated technologies and workflows. In upgrading their EHR system, Lullaby Medical Clinic aims to improve the practitioners experience. 
+# 1.1 Purpose
 An EHR system is a critical component in a modern healthcare facility. Gone are the days of paper records and large rooms of filing cabinets in which a patient’s records are stored. With EHR systems, all administrative tasks medical professionals are required to perform can be done within a single central system. These tasks include, but are not limited to, viewing and modifying patients’ records and scheduling lab tests for a patient, while also ensuring the necessary security and confidentiality measures are in place to protect patients.
 
 ## 1.2 Project Scope 
