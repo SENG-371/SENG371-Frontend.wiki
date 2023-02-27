@@ -1,4 +1,4 @@
-# Project Details:
+# Change 1
 ### Project Name:
 Emergency Room Flow Manager
 
@@ -50,7 +50,7 @@ Option 1
 |Ethan McNamara |Marketing Manager|
 <hr>
 
-# Project Details:
+# Change 2
 
 ### Project Name:
 Emergency Room Flow Manager
