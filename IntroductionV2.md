@@ -1,5 +1,3 @@
-[Back to home](Updated-Requirements-Document)
-
 # 1.0 Introduction
 Legacy electronic health record (EHR) systems can delay medical practitioners in their administrative duties due to outdated technologies and workflows. In upgrading their EHR system, Lullaby Medical Clinic aims to improve the practitioners experience. 
 # 1.1 Purpose
@@ -27,3 +25,5 @@ Section 3.0, the System Features, provides an in-depth look into the major featu
 Section 4.0, the External Interface Requirements, speaks to the other systems with which the EHR system will communicate and the considerations necessary for this communication to be effective. These external systems include user interfaces and software, hardware, and communication interfaces.
 
 Section 5.0, the Other Non-Functional Requirements, outline the characteristics of the system unrelated to the program’s business logic but are nonetheless important. These include aspects of the system related to usability, performance, security, and maintainability. 
+
+[Back to Requirements Document](Updated-Requirements-Document)
