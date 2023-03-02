@@ -13,7 +13,6 @@ March 3rd, 2023
 | Version | When | Who | What |
 |---|---|---|---|
 | 1.0 |  2023-01-30 | Lullaby Medical Clinic | Initial Drafting |
-|---|---|---|---|
 | 2.0 |  2023-03-05 | Lullaby Medical Clinic | Updated after receiving clients requests |
 
 <strong>Table of Contents</strong>
