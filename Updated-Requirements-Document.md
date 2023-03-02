@@ -5,14 +5,16 @@ Requirements Document<br></strong>
 Version 2.0
 <br>
 <br>
-February 27th, 2023
+March 3rd, 2023
 </div>
 <hr>
 <strong>Document History</strong>
 
 | Version | When | Who | What |
 |---|---|---|---|
-| 2.0 |  2023-02-27 | Lullaby Medical Clinic | Initial Drafting |
+| 1.0 |  2023-01-30 | Lullaby Medical Clinic | Initial Drafting |
+|---|---|---|---|
+| 2.0 |  2023-03-05 | Lullaby Medical Clinic | Updated after receiving clients requests |
 
 <strong>Table of Contents</strong>
 
