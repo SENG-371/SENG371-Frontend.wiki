@@ -12,6 +12,6 @@ Here you will find links to all the deliverables to each milestone
 ## Milestone 2
 - [Request for Change Document](Request-for-Change-Document)
 - [Updated Requirements Document](Updated-Requirements-Document)
-- [Updated Architecture (Mental Model)]()
+- [Updated Architecture (Mental Model)](Architecture-(Mental-Model)V2)
 - [CI/CD Tools]()
 - [Application Progress]()
