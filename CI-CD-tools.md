@@ -24,7 +24,7 @@ Overall, we are confident that our choice to use GitHub Pages for deployment is 
 
 # Backend:
 
-Our backend workflow is essential for ensuring our project's smooth operation. Specifically, we use a singular workflow called django.yml, which is responsible for upgrading to the latest version of pip and installing all the dependencies outlined in the requirements.txt file. This ensures that our project has the latest version of pip and all the dependencies it needs to function properly. Additionally, the workflow will run the tests found in [manage.py](http://manage.py/), which helps us identify any issues and fix them quickly.
+Our backend workflow is essential for ensuring our project's smooth operation. Specifically, we use a singular workflow called django.yml, which is responsible for upgrading to the latest version of pip and installing all the dependencies outlined in the requirements.txt file. This ensures that our project has the latest version of pip and all the dependencies it needs to function properly. Additionally, the workflow will run the tests found in manage.py, which helps us identify any issues and fix them quickly.
 
 By automating these tasks, we are able to significantly reduce the amount of manual work required to test and build our project. This saves our developers time and allows them to focus on creating new features and fixing bugs, rather than worrying about mundane and repetitive tasks.
 
