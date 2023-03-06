@@ -14,4 +14,4 @@ Here you will find links to all the deliverables to each milestone
 - [Updated Requirements Document](Updated-Requirements-Document)
 - [Updated Architecture (Mental Model)](Architecture-(Mental-Model)V2)
 - [CI/CD Tools](CI-CD-tools)
-- [Application Progress]()
+- [Application Progress](Application-Progress)
