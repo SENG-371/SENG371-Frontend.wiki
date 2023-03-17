@@ -15,3 +15,6 @@ Here you will find links to all the deliverables to each milestone
 - [Updated Architecture (Mental Model)](Architecture-(Mental-Model)V2)
 - [CI/CD Tools](CI-CD-tools)
 - [Application Progress](Application-Progress)
+
+## Milestone 3
+- [Root Cause Analysis & GQM](Root-Cause-Analysis-&-GQM)
