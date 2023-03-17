@@ -1,0 +1,23 @@
+Change #1: Remove the requirement for patients to be able to view their medical reports and records.
+
+Goal: Improve the system performance by removing the patient user class and its respective functionality and data in the database.
+Quantify goal with a question: What is our current response time for a set of standard operations?
+Metric: Time (ms) to perform said operations.
+
+Change #2: Remove the requirement of financial cost calculation of services scheduled by the system.
+
+Goal: Improve the user interface and experience by removing the cost calculations for the offered services.
+Question: Given the average user, how many clicks are required to perform a set of tasks?
+Metric: Average number of clicks performed by the users to execute a set of tasks.
+
+Change #3: When displaying patient records, group records into categories which can be expanded. Categories can be reorganized by users. Items under each category should be sorted based on priority/relevance by the system.
+
+Goal: Display the most relevant information for the medical practitioners first on the patient’s record page.
+Question: How often do medical practitioners need to scroll down to view the appropriate patient information?
+Metric: Percentage of users that scroll down when viewing patient records.
+
+Change #4: Add multi-factor authentication for two levels of medical practitioners during login. Doctors will be allowed to order tests and prescriptions and order patient tests. Nurses and other practitioners will be able to view and add patient data.
+
+Goal: Improve the security of the system and ensure patient records are not viewed or modified by unauthorized parties.
+Question: How many patient records are viewed or modified by unauthorized parties, even unintentionally?
+Metric: Number of patient records viewed or modified by unauthorized parties.
