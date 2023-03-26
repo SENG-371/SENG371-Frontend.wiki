@@ -26,7 +26,8 @@
 **Metric:** Percentage of users who find it easier to locate patient information after introducing the new category system.
 
 ## Change #4: When displaying records under each category should be sorted based on priority/relevance by the system.
-![Untitled Diagram drawio (6)](https://user-images.githubusercontent.com/91351791/225994677-a6ee73ad-b075-4392-86ed-80e44c101865.png)
+![change 4](https://user-images.githubusercontent.com/118778100/227804262-f0660554-e4ef-4abe-8553-765831f00205.png)
+
 
 **Goal:** Optimize the sorting of patient records within each category based on their priority or relevance to improve the efficiency of medical practitioners' workflow.
 
