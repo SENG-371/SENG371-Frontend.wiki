@@ -35,3 +35,14 @@
 **Question:** How many patient records are viewed or modified by unauthorized parties, even unintentionally?
 
 **Metric:** Number of patient records viewed or modified by unauthorized parties.
+
+## Change #5: Improvement of user interface by removing the patient's ability to verify the accuracy of the information recorded during the last appointment
+
+**Goal:** change the user interface by eliminating the need for patients to verify the accuracy of their information, simplifying the process for practitioners
+
+**Question:** How many steps are required for a practitioner to add information to the patient health record?
+
+**Metric:** Number of steps required for practitioner to order test/change recored.
+
+## Change #6:
+
