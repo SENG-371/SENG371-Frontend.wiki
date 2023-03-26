@@ -37,6 +37,8 @@
 **Metric:** Number of patient records viewed or modified by unauthorized parties.
 
 ## Change #5: Improvement of user interface by removing the patient's ability to verify the accuracy of the information recorded during the last appointment
+![change5 drawio](https://user-images.githubusercontent.com/118778100/227797470-be002921-262e-404c-a715-c1550dc5740c.png)
+
 
 **Goal:** change the user interface by eliminating the need for patients to verify the accuracy of their information, simplifying the process for practitioners
 
