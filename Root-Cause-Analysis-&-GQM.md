@@ -16,19 +16,26 @@
 
 **Metric:** Average number of clicks performed by the users to execute a set of tasks.
 
-## Change #3: When displaying patient records, group records into categories which can be expanded. Categories can be reorganized by users. Items under each category should be sorted based on priority/relevance by the system.
+## Change #3: When displaying patient records, group records into categories which can be expanded. The kinds of Categories can be reorganized by users.
 ![Untitled Diagram drawio (6)](https://user-images.githubusercontent.com/91351791/225994677-a6ee73ad-b075-4392-86ed-80e44c101865.png)
 
-**Goal:** Display the most relevant information for the medical practitioners first on the patient’s record page.
+**Goal:** Improve the organization of patient records by allowing users to group them into categories of their choice effortlessly.
 
-**Question:** How often do medical practitioners need to scroll down to view the appropriate patient information?
+**Question:** How can we improve the organization of patient records on the record page?
 
-**Metric:** Percentage of users that scroll down when viewing patient records.
+**Metric:** Percentage of users who find it easier to locate patient information after introducing the new category system.
 
-## Change #4: Add multi-factor authentication for two levels of medical practitioners during login. Doctors will be allowed to order tests and prescriptions and order patient tests. Nurses and other practitioners will be able to view and add patient data.
+## Change #4: When displaying records under each category should be sorted based on priority/relevance by the system.
+![Untitled Diagram drawio (6)](https://user-images.githubusercontent.com/91351791/225994677-a6ee73ad-b075-4392-86ed-80e44c101865.png)
+
+**Goal:** Optimize the sorting of patient records within each category based on their priority or relevance to improve the efficiency of medical practitioners' workflow.
+
+**Question:** How can we sort patient records to make it easier for medical practitioners to locate the most important information?
+
+**Metric:** Time taken by medical practitioners to locate the most important patient information before and after introducing the new sorting system.
+
+## Change #5: Add multi-factor authentication for two levels of medical practitioners during login. Doctors will be allowed to order tests and prescriptions and order patient tests. Nurses and other practitioners will be able to view and add patient data.
 ![Untitled Diagram drawio (7)](https://user-images.githubusercontent.com/91351791/225995104-25c121f6-40ea-4773-a8d5-4910c1bc9ac0.png)
-
-
 
 **Goal:** Improve the security of the system and ensure patient records are not viewed or modified by unauthorized parties.
 
@@ -36,9 +43,8 @@
 
 **Metric:** Number of patient records viewed or modified by unauthorized parties.
 
-## Change #5: Improvement of user interface by removing the patient's ability to verify the accuracy of the information recorded during the last appointment
+## Change #6: Improvement of user interface by removing the patient's ability to verify the accuracy of the information recorded during the last appointment
 ![change5 drawio](https://user-images.githubusercontent.com/118778100/227797470-be002921-262e-404c-a715-c1550dc5740c.png)
-
 
 **Goal:** change the user interface by eliminating the need for patients to verify the accuracy of their information, simplifying the process for practitioners
 
@@ -46,5 +52,5 @@
 
 **Metric:** Number of steps required for practitioner to order test/change recored.
 
-## Change #6:
+
 
