@@ -9,6 +9,7 @@ Emergency Room Flow Manager
 
 ### Request Description:
 Improve the user experience (UX) by moving the home button to the bottom right and redesigning it.
+
 ### Reasons for this Change Request:
 This change can make it easier for users to access the home button with one hand and improve the overall look and feel of the app.”
 
@@ -45,6 +46,7 @@ Option 1
 
 ### Request Description:
 Make hospital information more accessible and user-friendly by adding a closeable pop-up at the bottom middle of the screen.
+
 ### Reasons for this Change Request:
 This change can help users quickly access essential information and easily dismiss it when they’re done. The main reason for this change is to remove all the clutter from the screen to increase the app's useability.
 
@@ -85,7 +87,7 @@ Improve the algorithm for waiting times.
 This change can help users get more accurate waiting times and reduce frustration and confusion.
 
 ### Options considered to implement the change:
-Some options to consider include using machine learning algorithms to predict wait times based on historical data, or implementing a queue management system to better track wait times and improve the overall experience.
+Some options to consider include using machine learning algorithms to predict wait times based on historical data, or implementing a queue management system to track wait times better and improve the overall experience.
 
 ### Impact of each option (Cost, Scope, Schedule, Quality):
 **Option 1:**
@@ -121,7 +123,46 @@ Option 2
 |Request 4| March 31th, 2023|
 
 ### Request Description:
+Make stylistic changes to the pop-up and general layout changes.
+
 ### Options considered to implement the change:
+This change can help improve the overall look and feel of the app and make it more user-friendly.
+
+### Options considered to implement the change:
+Use a different font to make the pop-up more visually appealing, add more white space to reduce clutter and improve readability, or redesign the layout to make it more intuitive and user-friendly.
+
 ### Impact of each option (Cost, Scope, Schedule, Quality):
+**Option 1:**
+Cost: Low
+Scope: Minor
+Schedule: Short
+Quality: Low
+
+**Option 2:**
+* Cost: Low
+* Scope: Minor
+* Schedule: Short
+* Quality: Low
+
+**Option 3:**
+* Cost: Mediume
+* Scope: Significant
+* Schedule: Long
+* Quality: High
+
+### Chosen Solution:
+Option 1
+
+### Approval Signature(s)
+|Name |Position |
+|----|-------|
+|Merlin M'Cloud| CFO|
+|Jacskon Konkin |Project Manager|
+|Jackson Mcadams |Business Analyst|
+|Seyedmehrad Adimi |Human Resources|
+|Salam Fazil |Customer Support|
+|Ethan McNamara |Marketing Manager|
+<hr>
+
 
 [Back to Home](Home)
