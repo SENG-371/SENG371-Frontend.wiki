@@ -79,8 +79,40 @@ Option 1
 |Request 3| March 31th, 2023|
 
 ### Request Description:
+Improve the algorithm for waiting times.
 
 ### Reasons for this Change Request:
+This change can help users get more accurate waiting times and reduce frustration and confusion.
+
+### Options considered to implement the change:
+Some options to consider include using machine learning algorithms to predict wait times based on historical data, or implementing a queue management system to better track wait times and improve the overall experience.
+
+### Impact of each option (Cost, Scope, Schedule, Quality):
+**Option 1:**
+* Cost: Medium
+* Scope: Significant
+* Schedule: Long
+* Quality: High
+
+**Option 2:**
+* Cost: Low
+* Scope: Significant
+* Schedule: Short
+* Quality: High
+
+### Chosen Solution:
+Option 2
+
+### Approval Signature(s)
+|Name |Position |
+|----|-------|
+|Merlin M'Cloud| CFO|
+|Jacskon Konkin |Project Manager|
+|Jackson Mcadams |Business Analyst|
+|Seyedmehrad Adimi |Human Resources|
+|Salam Fazil |Customer Support|
+|Ethan McNamara |Marketing Manager|
+<hr>
 
 # Change 4
 
@@ -89,4 +121,7 @@ Option 1
 |Request 4| March 31th, 2023|
 
 ### Request Description:
+### Options considered to implement the change:
+### Impact of each option (Cost, Scope, Schedule, Quality):
+
 [Back to Home](Home)
