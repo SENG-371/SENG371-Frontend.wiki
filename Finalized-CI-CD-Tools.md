@@ -7,6 +7,7 @@ GitHub Actions allows us to automate what happens when code is pushed to either 
 
 Github Pages give us a simple way to deploy the frontend of our project. It allows us to attach our deployed frontend directly to our Github repository. Using these specific tools instead of other similar tools has made it very simple to set up automation and deployment for our project.
 
-Our team did talk about some of the other options like 
+Our team did talk about some of the other options, like Jenkins, Travis CI, CircleCI, and Bamboo, all having similar functionality to Github actions. With any of the tools previously listed, we could still create custom workflows to automate building, testing, and deployment. We chose to go with GitHub actions as it allowed everything to be centralized in one place, and it had functionality for the requirements introduced in milestone two. Additionally, using Github required the least complexity of learning and setting up the previously listed options. 
+
 
 [Back to Home](Home)
