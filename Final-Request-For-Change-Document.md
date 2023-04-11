@@ -2,6 +2,7 @@
 Emergency Room Flow Manager
 
 # Change 1
+
 |Request #|Date of Request|
 |-----|-----|
 |Request 1| March 31th, 2023|
@@ -11,6 +12,9 @@ Improve the user experience (UX) by moving the home button to the bottom right a
 ### Reasons for this Change Request:
 This change can make it easier for users to access the home button with one hand and improve the overall look and feel of the app.”
 
+### Options considered to implement the change:
+1. Modify the existing application.
+
 ### Impact of each option (Cost, Scope, Schedule, Quality):
 **Option 1:**
 * Cost: Low
@@ -18,4 +22,71 @@ This change can make it easier for users to access the home button with one hand
 * Schedule: Short
 * Quality: High
 
+### Chosen Solution:
+Option 1
+
+### Approval Signature(s)
+|Name |Position |
+|----|-------|
+|Merlin M'Cloud| CFO|
+|Jacskon Konkin |Project Manager|
+|Jackson Mcadams |Business Analyst|
+|Seyedmehrad Adimi |Human Resources|
+|Salam Fazil |Customer Support|
+|Ethan McNamara |Marketing Manager|
+<hr>
+
+
 # Change 2
+
+|Request #|Date of Request|
+|-----|-----|
+|Request 2| March 31th, 2023|
+
+### Request Description:
+Make hospital information more accessible and user-friendly by adding a closeable pop-up at the bottom middle of the screen.
+### Reasons for this Change Request:
+This change can help users quickly access essential information and easily dismiss it when they’re done. The main reason for this change is to remove all the clutter from the screen to increase the app's useability.
+
+### Options considered to implement the change:
+1. Modify the existing application.
+
+### Impact of each option (Cost, Scope, Schedule, Quality):
+**Option 1:**
+* Cost: Low
+* Scope: Minor
+* Schedule: Short
+* Quality: Medium
+
+### Chosen Solution:
+Option 1
+
+### Approval Signature(s)
+|Name |Position |
+|----|-------|
+|Merlin M'Cloud| CFO|
+|Jacskon Konkin |Project Manager|
+|Jackson Mcadams |Business Analyst|
+|Seyedmehrad Adimi |Human Resources|
+|Salam Fazil |Customer Support|
+|Ethan McNamara |Marketing Manager|
+<hr>
+
+# Change 3
+
+|Request #|Date of Request|
+|-----|-----|
+|Request 3| March 31th, 2023|
+
+### Request Description:
+
+### Reasons for this Change Request:
+
+# Change 4
+
+|Request #|Date of Request|
+|-----|-----|
+|Request 4| March 31th, 2023|
+
+### Request Description:
+[Back to Home](Home)
