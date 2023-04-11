@@ -11,5 +11,3 @@ The third part is the Admin part which includes Management, Documentation, and A
 This Mental Model offers a thorough perspective of an EHR medical system and its diverse elements. It may serve as a valuable tool to comprehend the system and pinpoint potential opportunities for enhancement.
 
 [Back to Home](Home)
-
-[Back to Home](Home)
