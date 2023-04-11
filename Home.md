@@ -24,3 +24,4 @@ Here you will find links to all the deliverables to each milestone
 - [Updates RD]()
 - [Finalized Mental Model](Finalized-Mental-Model)
 - [Software Self Adaptation](SSA)
+- [Finalized CI/CD Tools](Finalized-CI-CD-Tools)
