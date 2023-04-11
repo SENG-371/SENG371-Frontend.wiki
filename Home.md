@@ -22,5 +22,5 @@ Here you will find links to all the deliverables to each milestone
 ## Milestone 4
 - [Final Request For Change Document](Final-Request-For-Change-Document)
 - [Updates RD]()
-- [Finalized Mental Model]()
+- [Finalized Mental Model](Finalized-Mental-Model)
 - [Software Self Adaptation](SSA)
