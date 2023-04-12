@@ -87,7 +87,8 @@ Improve the algorithm for waiting times.
 This change can help users get more accurate waiting times and reduce frustration and confusion.
 
 ### Options considered to implement the change:
-Some options to consider include using machine learning algorithms to predict wait times based on historical data, or implementing a queue management system to track wait times better and improve the overall experience.
+1) Using machine learning algorithms to predict wait times based on historical data
+2) Implementing a queue management system to track wait times better and improve the overall experience.
 
 ### Impact of each option (Cost, Scope, Schedule, Quality):
 **Option 1:**
