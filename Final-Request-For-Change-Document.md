@@ -14,7 +14,8 @@ Improve the user experience (UX) by moving the home button to the bottom right a
 This change can make it easier for users to access the home button with one hand and improve the overall look and feel of the app.
 
 ### Options considered to implement the change:
-1. Modify the existing application.
+1. Add closing ability to the pop-up at the bottom middle of the screen.
+2. Change the way the overall ui to hide information better.
 
 ### Impact of each option (Cost, Scope, Schedule, Quality):
 **Option 1:**
