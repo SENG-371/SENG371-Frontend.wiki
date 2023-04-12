@@ -87,8 +87,8 @@ Improve the algorithm for waiting times.
 This change can help users get more accurate waiting times and reduce frustration and confusion.
 
 ### Options considered to implement the change:
-1) Using machine learning algorithms to predict wait times based on historical data
-2) Implementing a queue management system to track wait times better and improve the overall experience.
+1. Using machine learning algorithms to predict wait times based on historical data
+2. Implementing a queue management system to track wait times better and improve the overall experience.
 
 ### Impact of each option (Cost, Scope, Schedule, Quality):
 **Option 1:**
@@ -130,14 +130,16 @@ Make stylistic changes to the pop-up and general layout changes.
 This change can help improve the overall look and feel of the app and make it more user-friendly.
 
 ### Options considered to implement the change:
-Use a different font to make the pop-up more visually appealing, add more white space to reduce clutter and improve readability, or redesign the layout to make it more intuitive and user-friendly.
+1. Use a different font to make the pop-up more visually appealing.
+2. Adding more white space to reduce clutter and improve readability
+3. Redesign the layout to make it more intuitive and user-friendly.
 
 ### Impact of each option (Cost, Scope, Schedule, Quality):
 **Option 1:**
-Cost: Low
-Scope: Minor
-Schedule: Short
-Quality: Low
+* Cost: Low
+* Scope: Minor
+* Schedule: Short
+* Quality: Low
 
 **Option 2:**
 * Cost: Low
@@ -146,7 +148,7 @@ Quality: Low
 * Quality: Low
 
 **Option 3:**
-* Cost: Mediume
+* Cost: Medium
 * Scope: Significant
 * Schedule: Long
 * Quality: High
