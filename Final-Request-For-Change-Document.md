@@ -14,8 +14,7 @@ Improve the user experience (UX) by moving the home button to the bottom right a
 This change can make it easier for users to access the home button with one hand and improve the overall look and feel of the app.
 
 ### Options considered to implement the change:
-1. Add closing ability to the pop-up at the bottom middle of the screen.
-2. Change the way the overall ui to hide information better.
+1. Modify the existing application.
 
 ### Impact of each option (Cost, Scope, Schedule, Quality):
 **Option 1:**
@@ -52,13 +51,20 @@ Make hospital information more accessible and user-friendly by adding a closeabl
 This change can help users quickly access essential information and easily dismiss it when they’re done. The main reason for this change is to remove all the clutter from the screen to increase the app's useability.
 
 ### Options considered to implement the change:
-1. Modify the existing application.
+1. Add closing ability to the pop-up at the bottom middle of the screen.
+2. Change the way the overall ui to hide information better.
 
 ### Impact of each option (Cost, Scope, Schedule, Quality):
 **Option 1:**
 * Cost: Low
 * Scope: Minor
 * Schedule: Short
+* Quality: Medium
+
+**Option 2:**
+* Cost: Medium
+* Scope: High
+* Schedule: Medium
 * Quality: Medium
 
 ### Chosen Solution:
