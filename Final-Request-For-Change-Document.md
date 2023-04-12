@@ -11,7 +11,7 @@ Emergency Room Flow Manager
 Improve the user experience (UX) by moving the home button to the bottom right and redesigning it.
 
 ### Reasons for this Change Request:
-This change can make it easier for users to access the home button with one hand and improve the overall look and feel of the app.”
+This change can make it easier for users to access the home button with one hand and improve the overall look and feel of the app.
 
 ### Options considered to implement the change:
 1. Modify the existing application.
