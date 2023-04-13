@@ -1,12 +1,13 @@
 # 1.0 Introduction
 Legacy electronic health record (EHR) systems can delay medical practitioners in their administrative duties due to outdated technologies and workflows. In upgrading their EHR system, Lullaby Medical Clinic aims to improve the practitioners experience. 
+
 # 1.1 Purpose
 An EHR system is a critical component in a modern healthcare facility. Gone are the days of paper records and large rooms of filing cabinets in which a patient’s records are stored. With EHR systems, all administrative tasks medical professionals are required to perform can be done within a single central system. These tasks include, but are not limited to, viewing and modifying patients’ records and scheduling lab tests for a patient, while also ensuring the necessary security and confidentiality measures are in place to protect patients.
 
-## 1.2 Project Scope 
+# 1.2 Project Scope 
 Lullaby Medical Clinic has decided to replace their legacy EHR system with a new system. This new system will have a modern user interface for the medical personnel which aims to solve many of the issues in the legacy system. The legacy system up for replacement focuses on the administrative tasks undertaken by the health clinic employees for patient services. Administrative tasks related to internal human resources, billing and insurance, and ordering is not included in this scope.
 
-## 1.3 Glossary of Terms
+# 1.3 Glossary of Terms
 The following terms may be useful in understanding the below document:
 
 #### EHR
@@ -14,8 +15,7 @@ An electronic health record (EHR) system is an IT system used by medical facilit
 #### PIPA
 The Personal Information Protection Act (PIPA) is a federal Canadian statute regulating the storage and collection of personal information by third-party companies and organizations.
 
-
-## 1.4 Overview
+# 1.4 Overview
 The following document provides a comprehensive outline of the functionality required of Lullaby Medical Clinic’s upgraded EHR system. Included in this outline are some desired features and the users whose needs must be considered.
 
 Section 2.0, the Overall Description, contains information related to the perspective of the new solution, the new features to be added to the system, the system’s user classes and their differing needs, and the system and libraries upon which the EHR system will depend.
